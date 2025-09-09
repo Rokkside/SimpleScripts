@@ -1,5 +1,7 @@
-#! /bin/sh
+#! /bin/bash
 
-echo "Hello World!"
+echo "What's your name, stranger?"
 
-#This script is for test.
+read name
+
+echo "Hello, $name".
